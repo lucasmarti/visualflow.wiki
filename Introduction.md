@@ -1,5 +1,4 @@
-# Introduction
-## Compartment Models
+# Compartment Models
 A compartment model consists of compartments (represented as boxes)
 and flows (represented as arrows). A compartment contains an amount
 of something at a given time tx. In Figure 1.1, compartment U, for example,
