@@ -121,3 +121,5 @@ The process of translating an equation from a list of tokens to an executable
 object is illustrated in Equation 5.1, Figure 5.1 and Algorithm 2. The equation is first translated in a _parse tree_ using the production rules from the
 Syntax Analyzer. Then each node of the tree is replaced by an Object. In
 this way an equation can be computed by a post-order traversal of the tree.
+
+
