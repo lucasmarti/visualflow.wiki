@@ -83,3 +83,41 @@ before it is used.
 are unique.
 * There is at least one compartment defined.
 
+# Model Builder and Model Object
+Once the three preceding analysis are successful the input sequence is considered correct and meaningful. Now there has to be a way to extract the
+information and to build a model object that reflects the compartments, parameters and equations. This model object is then used to compute the data
+and conduct further analyses.
+
+## Method 1: The javac way (Compiler)
+The idea is to walk through the input sequence iteratively and to translate
+each token into a corresponding snippet of java code. These snippets are
+placed in a prepared Model.java file to complete and adapt the class. The
+complete Model.java file is then compiled into a Model.class file using the
+javac compiler. The last step is to load the class during runtime dynamically.
+
+### Advantages
+* When computing the model, the equations are written in bytecode,
+therefore the computation is fast.
+* There is no need to build a parse tree. The tokens of the equations are
+translated one by one.
+### Disadvantages
+* The use of javac at runtime presupposes the java compiler to be installed. Besides the classpath and path environment variables have
+to be set correctly. This makes the method user unfriendly and susceptible to errors.
+* The use of computer written source files in combination with existing
+code is unflexible and not elegant.
+* Writing, compiling and loading the files is time consuming.
+
+## Method 2: The interpreter way
+This method uses an existing model object and instantiates it with the corresponding values. The only part where it is a little bit difficult are the
+equations. Here the logic used by the Syntax Analyzer can be reused to
+build the parse tree.
+## Model
+A model object has **fields** to store the name, the version, the outputfile
+name, the number of runs, the number of steps, the precision and the type.
+As well it has a list of compartents, a list of parameters and a list of equations.
+## Equation
+An equation is composed of a destination compartment and a tree of Computable objects. They represent the right side of the differential equation.
+The process of translating an equation from a list of tokens to an executable
+object is illustrated in Equation 5.1, Figure 5.1 and Algorithm 2. The equation is first translated in a _parse tree_ using the production rules from the
+Syntax Analyzer. Then each node of the tree is replaced by an Object. In
+this way an equation can be computed by a post-order traversal of the tree.
