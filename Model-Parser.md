@@ -57,3 +57,29 @@ repeat
    create a new current sequence in which α replaces X
 until current sequence contains no non-terminals
 ```
+To express the left associativity of the operations − and / correctly, the
+production rules E → E − T and T → T/F have to be used. They are
+called _left recursive_.
+The derivation of a grammar with left recursive productions is fast when it
+is _rightmost_.
+
+### Top Down vs Bottom Up Parsing
+There are two approaches to build the parse tree for a sequence of nonterminals. A _Top Down Parsing_ algorithm begins with the starting nonterminal and moves down to the input sequence. A _Bottom Up Parsing_ algorithm begins with the input sequence and applies the production rules in
+order to obtain the starting non-terminal. Bottom Up algorithms are faster
+in general, Top Down algorithms, however, are less complicated to implement. The implemented syntax analyzer uses a _recursive top down algorithm_.
+
+## Semantic Analyzer
+The Semantic Analyzer is situated between the Syntax Analyzer and the
+Model Builder in the parsing pipeline. It verifies the semantic correctness
+of the input sequence.
+
+The implemented Semantic Analyzer makes the following checks:
+* Parameters and compartments are in the same namespace. Therefore
+each parameter and compartment has its own unique name.
+* Each parameter and compartment has to be declared and initialized
+before it is used.
+* There is an equation (DELTA line) for each compartment.
+* The model, version, output, type, runs, steps and precision lines exist and
+are unique.
+* There is at least one compartment defined.
+
