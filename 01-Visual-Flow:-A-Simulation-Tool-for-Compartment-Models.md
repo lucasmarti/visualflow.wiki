@@ -10,7 +10,10 @@ represent flows towards the compartment and outgoing arrows represent
 flows leaving the compartment. So the changing of a compartments value
 is the sum of all incoming arrows minus the sum of all outgoing arrows.
 
+[[images/Figure 1.1.png]]>
+
 Or,
+
 [[images/Equation 1.1.png]]
 
 As we can see in Figure 1.1 the flows depend on parameters and the compartments’ current values. Notice that the flows only depend on the models’
@@ -60,7 +63,7 @@ This allows a more realistic simulation for certain phenomenons. For example, th
 year. But in an extremely cold winter it may rise up to 5%. When using
 deterministic parameters we don’t pay attention to such phenomena.
 
-[[images/Figure1.2.png]]
+[[images/Figure 1.2.png]]>
 
 ### Multiple Runs
 A model can be computed multiple times (runs). When using stochastic
