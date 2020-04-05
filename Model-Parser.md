@@ -48,7 +48,7 @@ leftmost one, if the leftmost non-terminal always is chosen to be replaced. A
 derivation is a rightmost one, if the rightmost non-terminal always is chosen
 to be replaced.
 
-[[images/Algorithm 2.png]]git 
+[[images/Algorithm 1.png]]
 
 To express the left associativity of the operations − and / correctly, the
 production rules E → E − T and T → T/F have to be used. They are
@@ -116,3 +116,5 @@ Syntax Analyzer. Then each node of the tree is replaced by an Object. In
 this way an equation can be computed by a post-order traversal of the tree.
 
 [[images/Figure 5.1.png]]
+
+[[images/Algorithm 2.png]]
