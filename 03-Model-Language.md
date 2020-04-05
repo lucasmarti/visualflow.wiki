@@ -33,7 +33,7 @@ The sample model is called ”Simple SIR Model”, so we write:
 ## VERSION line
 The version line offers the possibility to distinguish between different versions of a model. It has no influence on the computation. We call the version ”det simula 1” (and ”stoch simula 1” in simulation 2).
 * VERSION="det simula 1"
-3.2.6 OUTPUT line
+## OUTPUT line
 Next we have to specify a filename where the results of the simulation are
 saved. The filename is entered without extension. Visual Flow will add
 the extensions .xsl, .head and .data automatically. The files are put in the
