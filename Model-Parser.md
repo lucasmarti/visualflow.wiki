@@ -48,15 +48,8 @@ leftmost one, if the leftmost non-terminal always is chosen to be replaced. A
 derivation is a rightmost one, if the rightmost non-terminal always is chosen
 to be replaced.
 
-### Algorithm 1
-```
-current sequence = starting non-termial
-repeat
-   find a non-terminal X in the current sequence
-   find a production in the grammar with X on the left of the form X → α
-   create a new current sequence in which α replaces X
-until current sequence contains no non-terminals
-```
+[[images/Algorithm 2.png]]git 
+
 To express the left associativity of the operations − and / correctly, the
 production rules E → E − T and T → T/F have to be used. They are
 called _left recursive_.
