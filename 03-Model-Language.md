@@ -50,6 +50,7 @@ simply be set to 1. In simulation 1 we write:
 Normal: When we want to make a stochastic computation (simulation 2)
 we select this option.
 * TYPE=Normal
+
 Note: When selecting the Normal type, parameters with no STD extension
 have a default standard deviation of 0.
 ## PRECISION line
@@ -63,6 +64,7 @@ This line fixes the duration of your simulation. In both simulations the
 model is computed for 40 steps. This produces 41 values (40 computed and
 the initial value) per compartment at the end. To do this we type:
 * STEPS=40
+
 Note: steps is an integer value >0.
 ## RUNS line
 When simulating the model in the stochastic mode it is interesting to run
@@ -79,6 +81,7 @@ In simulation 2 δ has a standard deviation of 0.005. So we write:
 * PARAMETER mu=0.01 STD=0
 * PARAMETER beta=0.001 STD=0
 * PARAMETER delta=0.1 STD=0.005
+
 Note: The type in simulation 2 has to be ”Normal”.
 ## COMPARTMENT line(s)
 In this type of line we can declare compartments and their initial values.
@@ -86,6 +89,7 @@ For our simulations we write:
 * COMPARTMENT s=1000
 * COMPARTMENT i=1
 * COMPARTMENT r=0
+
 Note: compartment names and parameter names have to begin with a
 lower case character.
 ## DELTA line(s)
