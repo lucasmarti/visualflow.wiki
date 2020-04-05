@@ -7,6 +7,8 @@ analyzes or visualizations.
 The Visual Flow architecture follows this idea by splitting up the program
 into three independent sub-programs (see Figure 2.1).
 
+[[images/Figure 2.1.png]]
+
 # Model Editor
 The model editor is a augmented ASCII text editor that provides macros
 to facilitate the implementation of compartment models. Details about the
@@ -38,3 +40,4 @@ three result files *.data, *.xls and *.head. This simplifies the implementation
 of additional components like a parameter optimization tool or additional
 post-processing tools.
 
+[[images/Figure 2.2.png]]
