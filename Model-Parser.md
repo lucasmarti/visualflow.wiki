@@ -38,3 +38,23 @@ where A is a non-terminal and w is a word of non-terminals and/or terminals. The
 The most common notation used to express a context-free grammar is the
 Backus-Naur Form (BNF). Table D.2 lists all the production rules used to
 express the VFML Grammar.
+
+## Derivation Algorithm
+A sequence of terminals (tokens) is part of the given language when it can
+be derived from the starting non-terminal. (see _Algorithm 1_) It is possible
+for a given sequence of terminals to be derived in different ways. This
+depends on the non-terminal that is chosen to be replaced. A derivation is a
+leftmost one, if the leftmost non-terminal always is chosen to be replaced. A
+derivation is a rightmost one, if the rightmost non-terminal always is chosen
+to be replaced.
+
+`current sequence = starting non-termial`
+`**repeat**`
+
+find a non-terminal X in the current sequence
+
+find a production in the grammar with X on the left of the form X → α
+
+create a new current sequence in which α replaces X
+
+**until** current sequence contains no non-terminals`
