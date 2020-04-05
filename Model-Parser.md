@@ -122,4 +122,4 @@ object is illustrated in Equation 5.1, Figure 5.1 and Algorithm 2. The equation 
 Syntax Analyzer. Then each node of the tree is replaced by an Object. In
 this way an equation can be computed by a post-order traversal of the tree.
 
-
+[[images/Figure 5.1.png]]
