@@ -10,7 +10,7 @@ represent flows towards the compartment and outgoing arrows represent
 flows leaving the compartment. So the changing of a compartments value
 is the sum of all incoming arrows minus the sum of all outgoing arrows.
 
-[[images/Figure 1.1.png]]>
+[[images/Figure 1.1.png]]
 
 Or,
 
