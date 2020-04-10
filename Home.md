@@ -3,7 +3,7 @@ Welcome to the Visual Flow Project
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Covid-19-curves-graphic-social-v3.gif/800px-Covid-19-curves-graphic-social-v3.gif)
 
 ## Introduction
-In the current COVID-19 Pandemic, epidemiologist worldwide are working on making predictions about the future development of the number of infected people. 
+In the current COVID-19 Pandemic, epidemiologist worldwide are working on making predictions about the future development of the number of covid-infected people. 
 To do this, they develop mathematical models such as the [SIR Model](https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology#The_SIR_model) .
 
 These models are then comupted using appropriate simulation tools.
