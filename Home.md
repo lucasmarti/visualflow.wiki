@@ -1,5 +1,10 @@
 Welcome to the Visual Flow Project
 
+
+## Goals of the Project
+* Transform Visual Flow into a Web Application 
+
+## What is Visual Flow
 Visual Flow is a software tool to compute compartment models in deterministic
 and stochastic modes. Models can be described in a intuitive and
 user friendly language through a interactive, graphical Editor. Results are
@@ -25,5 +30,4 @@ was that they couldn’t compute with integer values.
 ## Motivation for Visual Flow 2.0
 The main motivation for Visual Flow 2.0 is the current COVID-19 Pandemic.
 
-## Goals for Visual Flow 2.0
-1. Transform Visual Flow into a Web Application 
+
