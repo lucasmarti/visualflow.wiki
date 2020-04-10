@@ -1,6 +1,6 @@
 Welcome to the Visual Flow Project
 
-In the current COVID-19 Pandemic 
+In the current COVID-19 Pandemic researchers 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Covid-19-curves-graphic-social-v3.gif/800px-Covid-19-curves-graphic-social-v3.gif)
 ## Goals of the Project
