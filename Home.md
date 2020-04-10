@@ -41,3 +41,9 @@ was that they couldn’t compute with integer values.
 
 ## Goals of the Project
 The first version of Visual Flow was developed in 2006 as a Java desktop application. The goal of this project is to transform Visual Flow into a modern web application.
+
+### Tasks
+* Develop a modern Web User Interface (Model Editor, Graph Visualization)
+* Develop a REST API for the Model Computation Engine
+* Develop a new persistence model (the current is single user and file system based)
+* Find a hosting
