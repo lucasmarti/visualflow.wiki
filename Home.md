@@ -18,6 +18,7 @@ value, and variance and computes the 95% confidence interval for the mean
 value.
 
 ## The Model Editor
+To implement a model such as SIR, Visual Flow has its own Modelling Language (VFML).
 [[images/Compartment Model Editor3.png]]
 ## Graphical visualization of an infectious desease
 [[images/SIR_Graph1.png]]
