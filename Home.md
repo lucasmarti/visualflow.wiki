@@ -17,6 +17,13 @@ Graphs. In the stochastic mode Visual Flow performs analysis for mean
 value, and variance and computes the 95% confidence interval for the mean
 value.
 
+## The Model Editor
+[[images/Compartment Model Editor3.png]]
+## Graphical visualization of an infectious desease
+[[images/SIR_Graph1.png]]
+## Comparing the number of infected individuals with different infection rates
+[[images/Comparing_R0_Graphic.png]]
+
 ## Motivation form Visual Flow 1.0
 Visual Flow was developed in 2006 as part of a Master thesis by Lucas Marti. It is the outcome of a collaboration of the Insitute of Computer Science
 at the University of Neuchâtel and the Swiss Tropical Institute in Basel. PH
