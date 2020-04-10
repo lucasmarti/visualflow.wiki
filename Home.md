@@ -4,7 +4,7 @@ Welcome to the Visual Flow Project
 
 ## Introduction
 In the current COVID-19 Pandemic, epidemiologist worldwide are working on making predictions about the future development of the number of covid-infected people. 
-To do this, they develop mathematical models such as the [SIR Model](https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology#The_SIR_model) .
+To do this, they develop mathematical models such as the [SIR Model](https://github.com/lucasmarti/visualflow/wiki/The-Simple-SIR-Model) .
 
 These models are then comupted using appropriate simulation tools.
 
