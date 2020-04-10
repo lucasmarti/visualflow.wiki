@@ -8,7 +8,7 @@ Graphs. In the stochastic mode Visual Flow performs analysis for mean
 value, and variance and computes the 95% confidence interval for the mean
 value.
 
-## Motivation
+## Motivation form Visual Flow 1.0
 Visual Flow was developed in 2006 as part of a Master thesis by Lucas Marti. It is the outcome of a collaboration of the Insitute of Computer Science
 at the University of Neuchâtel and the Swiss Tropical Institute in Basel. PH
 Dr. Jakob Zinsstag described in [ZRO+05] a model of animal-to-human brucellosis
@@ -18,8 +18,8 @@ in sheep and cattle populations and its transmission to humans. On
 the basis of this model and statistical data from Mongolia, deterministic
 simulations were made. They allowed to analyze different vaccination scenarios
 and to make predictions on the future development of this epidemic.
-For the simulation of these kinds of models different software solutions exist
-today. They work fine for deterministic simulations but none of them is
+For the simulation of these kinds of models different software solutions existed. They worked fine for deterministic simulations but none of them was
 able to do a stochastic simulation. An other weak spot of these software solutions
-is that they can’t compute with integer values.
+was that they couldn’t compute with integer values.
 
+## Motivation for Visual Flow 2.0
