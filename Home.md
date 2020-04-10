@@ -1,11 +1,11 @@
 Welcome to the Visual Flow Project
 
 ## Introduction
-In the current COVID-19 Pandemic, researchers worldwide are trying
+In the current COVID-19 Pandemic, epidemiologist worldwide are trying
 to make predictions about the future development of the number of infected people. 
 To do this, they develop mathematical models such as the [SIR Model](https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology#The_SIR_model) .
 
-These models are then calculated using appropriate simulation software.
+These models are then comupted using appropriate simulation tools.
 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Covid-19-curves-graphic-social-v3.gif/800px-Covid-19-curves-graphic-social-v3.gif)
@@ -13,7 +13,7 @@ These models are then calculated using appropriate simulation software.
 * Transform Visual Flow into a Web Application 
 
 ## What is Visual Flow
-Visual Flow is a software tool to compute compartment models in deterministic
+Visual Flow is a software tool to compute such compartment models in deterministic
 and stochastic modes. Models can be described in a intuitive and
 user friendly language through a interactive, graphical Editor. Results are
 stored in an Excel readable Format or can directly be visualized in Line
