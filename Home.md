@@ -33,9 +33,4 @@ able to do a stochastic simulation. An other weak spot of these software solutio
 was that they couldn’t compute with integer values.
 
 ## Goals of the Project
-* Transform Visual Flow into a Web Application 
-
-## Motivation for Visual Flow 2.0
-The main motivation for Visual Flow 2.0 is the current COVID-19 Pandemic.
-
-
+The first version of Visual Flow was developed in 2006 as a Java desktop application. The goal of this project is to develop Visual Flow into a modern web application.
