@@ -9,16 +9,16 @@ To do this, they develop mathematical models such as the [SIR Model](https://git
 These models are then comupted using appropriate simulation tools.
 
 ## What is Visual Flow
-Visual Flow is a software tool to compute such compartment models in deterministic
+Visual Flow is a software tool to compute such [compartment models](https://github.com/lucasmarti/visualflow/wiki/Compartment-Models) in deterministic
 and stochastic modes. Models can be described in a intuitive and
-user friendly language through a interactive, graphical Editor. Results are
+user friendly [language](https://github.com/lucasmarti/visualflow/wiki/Model-Language) through a interactive, graphical Editor. Results are
 stored in an Excel readable Format or can directly be visualized in Line
 Graphs. In the stochastic mode Visual Flow performs analysis for mean
 value, and variance and computes the 95% confidence interval for the mean
 value.
 
 ## The Model Editor
-Compartment Models such as SIR can be implemented with the _Visual Flow Model Language_.
+Compartment Models such as SIR can be implemented with the _[Visual Flow Model Language](https://github.com/lucasmarti/visualflow/wiki/Model-Language)_.
 [[images/Compartment Model Editor3.png]]
 ## Graphical visualization of an infectious desease
 [[images/SIR_Graph1.png]]
