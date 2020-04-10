@@ -1,6 +1,8 @@
 Welcome to the Visual Flow Project
 
+In the current COVID-19 Pandemic 
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Covid-19-curves-graphic-social-v3.gif/800px-Covid-19-curves-graphic-social-v3.gif)
 ## Goals of the Project
 * Transform Visual Flow into a Web Application 
 
