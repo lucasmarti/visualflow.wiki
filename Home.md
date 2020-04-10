@@ -23,3 +23,7 @@ able to do a stochastic simulation. An other weak spot of these software solutio
 was that they couldn’t compute with integer values.
 
 ## Motivation for Visual Flow 2.0
+The main motivation for Visual Flow 2.0 is the current COVID-19 Pandemic.
+
+## Goals for Visual Flow 2.0
+1. Transform Visual Flow into a Web Application 
