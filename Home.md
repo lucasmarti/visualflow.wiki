@@ -39,4 +39,4 @@ able to do a stochastic simulation. An other weak spot of these software solutio
 was that they couldn’t compute with integer values.
 
 ## Goals of the Project
-The first version of Visual Flow was developed in 2006 as a Java desktop application. The goal of this project is to develop Visual Flow into a modern web application.
+The first version of Visual Flow was developed in 2006 as a Java desktop application. The goal of this project is to transform Visual Flow into a modern web application.
