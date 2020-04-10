@@ -1,2 +1,25 @@
 Welcome to the Visual Flow Project
 
+Visual Flow is a software tool to compute compartment models in deterministic
+and stochastic modes. Models can be described in a intuitive and
+user friendly language through a interactive, graphical Editor. Results are
+stored in an Excel readable Format or can directly be visualized in Line
+Graphs. In the stochastic mode Visual Flow performs analysis for mean
+value, and variance and computes the 95% confidence interval for the mean
+value.
+
+## Motivation
+Visual Flow was developed in 2006 as part of a Master thesis by Lucas Marti. It is the outcome of a collaboration of the Insitute of Computer Science
+at the University of Neuchâtel and the Swiss Tropical Institute in Basel. PH
+Dr. Jakob Zinsstag described in [ZRO+05] a model of animal-to-human brucellosis
+transmission in Mongolia he developed. This model, a compartment
+model, describes the transmission and propagation of brucellosis, an epidemic,
+in sheep and cattle populations and its transmission to humans. On
+the basis of this model and statistical data from Mongolia, deterministic
+simulations were made. They allowed to analyze different vaccination scenarios
+and to make predictions on the future development of this epidemic.
+For the simulation of these kinds of models different software solutions exist
+today. They work fine for deterministic simulations but none of them is
+able to do a stochastic simulation. An other weak spot of these software solutions
+is that they can’t compute with integer values.
+
